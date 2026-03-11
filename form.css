@@ -1,0 +1,38 @@
+*{
+  margin: 0px;
+  padding: 0px;
+}
+body{
+  justify-content: center;
+  align-items: center;
+  animation: karan 8s infinite alternate;
+}
+.box{
+  height: 500px;
+  width: 700px;
+  text-align: center;
+  justify-self: center; 
+  border: 2px solid black;
+  border-radius: 15px;
+}
+fieldset{
+  justify-items: center;
+  background-color: lightgray;
+  height: 500px;
+}
+#ii{
+  height: 200px;
+  width: 700px;
+  border: 2px solid black;
+  border-radius: 15px;
+  justify-items: center;
+  background-color: lightblue;
+  
+}
+@keyframes karan{
+  0%{background-color: lightblue;}
+  25%{background-color: lightcyan;}
+  50%{background-color: lightgray;}
+  75%{background-color: lightpink;}
+  100%{background-color: lightgrey;}
+}
